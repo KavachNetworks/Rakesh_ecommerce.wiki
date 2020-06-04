@@ -6,6 +6,7 @@ Modern electronic commerce typically uses the World Wide Web for at least one pa
 
 In Our project there are many features for the customer like he/she can register,login,search products,view product,add products to cart,checkout feature,payment feature and etc.
 
+There are the :
 * [UML](https://github.com/KavachNetworks/Rakesh_ecommerce/wiki/UML)
 * [ER Diagram](https://github.com/KavachNetworks/Rakesh_ecommerce/wiki/ER-Diagram)
 

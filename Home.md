@@ -16,4 +16,5 @@ In Our project there are many features for the customer like he/she can register
 # UML and ER Diagram:-
 * [UML](https://github.com/KavachNetworks/Rakesh_ecommerce/wiki/UML)
 * [ER Diagram](https://github.com/KavachNetworks/Rakesh_ecommerce/wiki/ER-Diagram)
+* [Flow chart](https://github.com/KavachNetworks/Rakesh_ecommerce/wiki/Flow-chart)
 

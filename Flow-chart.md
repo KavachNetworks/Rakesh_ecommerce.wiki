@@ -1,0 +1,1 @@
+![Flow chart](https://github.com/KavachNetworks/Rakesh_ecommerce/blob/master/FlowchartDiagram1.jpg)

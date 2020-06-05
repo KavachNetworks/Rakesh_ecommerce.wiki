@@ -13,7 +13,7 @@ In Our project there are many features for the customer like he/she can register
 ### 7.checkout
 ### 8.payment feature
 
-# UML and ER Diagram:-
+# Diagram:-
 * [UML](https://github.com/KavachNetworks/Rakesh_ecommerce/wiki/UML)
 * [ER Diagram](https://github.com/KavachNetworks/Rakesh_ecommerce/wiki/ER-Diagram)
 * [Flow chart](https://github.com/KavachNetworks/Rakesh_ecommerce/wiki/Flow-chart)
